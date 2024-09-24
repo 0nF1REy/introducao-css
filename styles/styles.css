@@ -1,0 +1,30 @@
+body {
+      background-color: #1b8ab6;
+      color: #000070;
+      font-size: 32px;
+}
+div {
+     background-color: #ffffff;
+     width: 800px;
+}
+h4,footer,ul {
+              color: #000000;
+}
+footer {
+        background-color: #ffffff;
+        height: 90px;
+        font-size: 15px;
+}
+h1,h4 {
+    font-size: 80px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+h4 {
+    font-size:60px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+p {
+   text-align: justify;
+}
+
