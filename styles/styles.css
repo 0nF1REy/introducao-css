@@ -9,6 +9,7 @@ body {
       color: #000070;
       font-size: 27px;
       font-family: "Fira Code";
+      padding: 40px;
 }
 div {
      background-color: #ffffff;
@@ -37,5 +38,21 @@ p {
    text-align: justify;
    padding: 20px;
    font-size: 30px;
+}
+a {
+   margin-right: 16px;
+   text-decoration-line: none;
+   border-style: solid;
+   border-color: #abd103d2;
+   border-width: 4px;
+   border-radius: 10px;
+   padding-left: 16px;
+   padding-right: 12px;
+   padding-top: 6px;
+   padding-bottom: 4px;
+ }
+ a:hover {
+          color: #1b8ab6;
+          background-color: #c8f306d2;
 }
 
