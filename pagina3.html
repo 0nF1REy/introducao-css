@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="html,css">
+<title>Flexbox</title>
+    <style>
+        #container {
+                    background-color: gray;
+                    height: 100vh;
+                    display: flex;
+                    flex-direction: column-reverse;
+                    justify-content: center; /* Alinhamento no eixo principal */
+                    align-items: center; /* Alinhamento no eixo transversal */
+        }
+        #caixa1, #caixa2, #caixa3 {
+                                   width: 15%;
+                                   height: 10%;
+                                   padding: 20px;
+                                   margin: 15px;
+        }
+        #caixa1 {
+                 background-color: #ff0000;
+        }
+        #caixa2 {
+                 background-color: #00ff00;
+        }
+        #caixa3 {
+                 background-color: #0000ff;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div id="caixa1">Caixa1</div>
+        <div id="caixa2">Caixa2</div>
+        <div id="caixa3">Caixa3</div>
+    </div>
+</body>
+</html>
