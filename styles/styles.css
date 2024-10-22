@@ -51,8 +51,12 @@ a {
    padding-top: 6px;
    padding-bottom: 4px;
  }
- a:hover {
-          color: #1b8ab6;
-          background-color: #c8f306d2;
+a:hover {
+         color: #1b8ab6;
+         background-color: #c8f306d2;
+}
+.vermelito:hover {
+    border-color: #f00000;
+    background-color: #700000;    
 }
 
