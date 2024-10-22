@@ -2,18 +2,55 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="description" content="html,css">
-<title>Flexbox</title>
+    <!--Ícones-->
+    <link rel="stylesheet" href="./assets/icons/fontawesome/css/fontawesome.min.css">
+    <link rel="stylesheet" href="./assets/icons/fontawesome/css/brands.min.css">
+    <link rel="stylesheet" href="./assets/icons/fontawesome/css/solid.min.css">
+    <!---------------------------------------->
+    <meta name="description" content="html,css,flexbox">
+    <title>Flexbox</title>
     <style>
+        h1 {
+            text-decoration-line: underline;
+            text-decoration-style: dashed;
+            text-decoration-thickness: 5px;
+            letter-spacing: 15px;
+            word-spacing: 2px;
+            color: #1b8ab6;
+            text-shadow: 3px 3px 35px #700000,
+                        1px 1px 2px #007000,
+                        1px 1px 60px #000070;
+        }
+        a {
+           margin-right: 16px;
+           text-decoration-line: none;
+           border-style: solid;
+           border-color: #abd103d2;
+           border-width: 4px;
+           border-radius: 10px;
+           padding-left: 16px;
+           padding-right: 12px;
+           padding-top: 6px;
+           padding-bottom: 4px;
+        }
+        a:hover {
+                 color: #1b8ab6;
+                 background-color: #c8f306d2;
+        }
+        .vermelito:hover {
+                          border-color: #f00000;
+                          background-color: #700000;    
+        }
         #container {
                     background-color: gray;
                     height: 100vh;
                     display: flex;
-                    flex-direction: column-reverse;
+                    flex-direction: column;
                     justify-content: center; /* Alinhamento no eixo principal */
                     align-items: center; /* Alinhamento no eixo transversal */
         }
-        #caixa1, #caixa2, #caixa3 {
+        #caixa1, #caixa2, #caixa3,
+        #caixa4, #caixa5, #caixa6 {
                                    width: 15%;
                                    height: 10%;
                                    padding: 20px;
@@ -28,13 +65,36 @@
         #caixa3 {
                  background-color: #0000ff;
         }
+        #caixa4 {
+                 background-color: #700000;
+        }
+        #caixa5 {
+                 background-color: #007000;
+        }
+        #caixa6 {
+                 background-color: #000070;
+        }
     </style>
 </head>
 <body>
+    <header>
+        <nav>
+            <a href="./" class="vermelito">Home
+            <i class="fa-solid fa-house"></i> </a>
+            <a href="./pagina2.html" class="vermelito">Página 2</a>
+        </nav>
+        <h1>Conteúdo da página 3</h1>
+    </header>
     <div id="container">
         <div id="caixa1">Caixa1</div>
         <div id="caixa2">Caixa2</div>
         <div id="caixa3">Caixa3</div>
+        <div id="caixa4">Caixa4</div>
+        <div id="caixa5">Caixa5</div>
+        <div id="caixa6">Caixa6</div>
     </div>
+    <footer>
+        Projeto desenvolvido por: Alan Ryan da Silva Domingues.
+    </footer>
 </body>
 </html>
